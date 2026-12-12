@@ -1,3 +1,7 @@
+<img src=".github/project-cover.svg" width="100%" alt="Inventory Manager · Manage stock records and trace inventory changes.">
+
+[Applications](apps/) · [Documentation](docs/) · [Configuration](config/)
+
 # 📦 Inventory Management System (IMS)
 
 <div align="center">
@@ -38,7 +42,7 @@
 - [⚙️ Getting Started & Installation Guide](#️-getting-started--installation-guide)
   - [Prerequisites](#prerequisites)
   - [Step-by-Step Setup](#step-by-step-setup)
-  - [Preset Demo User Credentials](#preset-demo-user-credentials)
+  - [Local accounts](#local-accounts)
 - [💡 Engineering Principles & How It Works](#-engineering-principles--how-it-works)
   - [Service Layer Pattern](#service-layer-pattern)
   - [Concurrency & Data Integrity](#concurrency--data-integrity)
@@ -313,17 +317,9 @@ Visit **http://127.0.0.1:8000/** in your browser.
 
 ---
 
-### Preset Demo User Credentials
+### Local accounts
 
-When running `python manage.py seed_demo_data`, the following test accounts are automatically created:
-
-| Role | Username / Email | Password | Access Level |
-| :--- | :--- | :--- | :--- |
-| **Administrator** | `admin@example.com` | `password123!` | Full system & user administration |
-| **Inventory Manager** | `manager@example.com` | `password123!` | Full stock, purchasing & catalog access |
-| **Sales Staff** | `staff@example.com` | `password123!` | Sales order processing & invoice printing |
-
----
+Create a local administrator with `python manage.py createsuperuser`. Keep demo accounts restricted to disposable development environments.
 
 ## 💡 Engineering Principles & How It Works
 
